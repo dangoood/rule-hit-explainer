@@ -1,0 +1,7 @@
+# Example rule list — try: python3 rule_hit.py rules.example.txt www.google.com
+DOMAIN,example.com,DIRECT
+DOMAIN-SUFFIX,google.com,PROXY
+DOMAIN-KEYWORD,youtube,PROXY
+IP-CIDR,10.0.0.0/8,DIRECT
+DOMAIN,mail.google.com,DIRECT
+MATCH,PROXY
